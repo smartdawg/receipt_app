@@ -5,7 +5,7 @@
  * Use E.164 format with country code (for example: "+14155550123").
  */
 export const RECEIPT_CONFIG = {
-  RECIPIENT_PHONE_NUMBER: '+16298883616',
+  RECIPIENT_PHONE_NUMBER: '+183616',
   SMS_BODY_TEXT: 'Receipt image',
   /** Strictly below 1 MB (1,000,000 bytes) for reliable MMS delivery */
   MAX_IMAGE_BYTES: 950 * 1024,
