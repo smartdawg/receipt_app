@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0B0D10" />
+  <rect x="44" y="44" width="424" height="424" rx="84" stroke="#1E242E" stroke-width="4" />
+  <!-- Viewfinder corners -->
+  <path d="M128 176V136C128 131.582 131.582 128 136 128H176" stroke="#F5F7FA" stroke-width="16" stroke-linecap="round" />
+  <path d="M336 128H376C380.418 128 384 131.582 384 136V176" stroke="#F5F7FA" stroke-width="16" stroke-linecap="round" />
+  <path d="M384 336V376C384 380.418 380.418 384 376 384H336" stroke="#F5F7FA" stroke-width="16" stroke-linecap="round" />
+  <path d="M176 384H136C131.582 384 128 380.418 128 376V336" stroke="#F5F7FA" stroke-width="16" stroke-linecap="round" />
+  <!-- Receipt sheet -->
+  <path d="M192 172H320V336L298.667 322L277.333 336L256 322L234.667 336L213.333 322L192 336V172Z" fill="#F5F7FA" />
+  <rect x="216" y="204" width="80" height="12" rx="6" fill="#0B0D10" />
+  <rect x="216" y="232" width="52" height="10" rx="5" fill="#64748B" />
+  <rect x="216" y="256" width="68" height="10" rx="5" fill="#64748B" />
+  <!-- Signal orange shutter / send dot -->
+  <circle cx="336" cy="336" r="52" fill="#FF4D00" />
+  <path d="M320 336H352M352 336L338 322M352 336L338 350" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
